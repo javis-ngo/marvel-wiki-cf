@@ -20,6 +20,11 @@ npx wrangler pages dev public
 # mở http://localhost:8788
 ```
 
+## Cloudflare Pages
+```bash
+https://marvel-wiki-cf.ngotriduc0411.workers.dev/
+```
+
 ## Các route
 | URL | Nội dung | API dùng |
 |---|---|---|
