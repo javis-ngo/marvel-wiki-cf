@@ -2,7 +2,7 @@
 // ===== Cấu hình =====
 // true : gọi qua proxy /api (Cloudflare Pages Function) -> có cache edge, không lo CORS
 // false: gọi thẳng Fandom từ trình duyệt với origin=* (dùng khi chạy file tĩnh không có Function)
-const USE_PROXY = true;
+const USE_PROXY = false;
 const DIRECT_API = "https://marvel.fandom.com/api.php";
 const WIKI_BASE = "https://marvel.fandom.com/wiki/";
 
