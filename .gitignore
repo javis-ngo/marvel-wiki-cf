@@ -1,0 +1,13 @@
+# Wrangler local state
+.wrangler/
+
+# Biến môi trường/secret khi chạy local (nếu sau này dùng)
+.dev.vars
+
+# Node
+node_modules/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

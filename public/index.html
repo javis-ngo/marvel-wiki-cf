@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Marvel Wiki Viewer</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/">MARVEL<span>wiki</span></a>
+    <form id="search-form" class="search" role="search">
+      <label for="q" class="sr-only">Tìm kiếm</label>
+      <input id="q" name="q" type="search" list="suggest" placeholder="Tìm nhân vật, comic, team..." autocomplete="off">
+      <datalist id="suggest"></datalist>
+      <button type="submit">Tìm</button>
+    </form>
+    <nav class="nav">
+      <a href="#/category/Characters">Nhân vật</a>
+      <a href="#/category/Comics">Comics</a>
+      <a href="#/category/Teams">Teams</a>
+      <a href="#/random">Ngẫu nhiên</a>
+    </nav>
+  </header>
+
+  <main id="app" aria-live="polite"></main>
+
+  <footer class="footer">
+    Nội dung lấy từ <a href="https://marvel.fandom.com" target="_blank" rel="noopener">Marvel Database (Fandom)</a>
+    qua MediaWiki API. Văn bản theo giấy phép
+    <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA</a>;
+    hình ảnh thuộc chủ sở hữu tương ứng. Trang này không liên kết với Marvel hay Fandom.
+  </footer>
+  <script src="/app.js"></script>
+</body>
+</html>

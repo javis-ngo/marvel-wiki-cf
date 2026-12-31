@@ -1,0 +1,44 @@
+:root{--bg:#0f1115;--panel:#181b22;--line:#2a2f3a;--text:#e7e9ee;--muted:#9aa3b2;--red:#e62429;--link:#6cb4ff}
+@media (prefers-color-scheme: light){:root{--bg:#f5f6f8;--panel:#fff;--line:#dde1e7;--text:#1b1e24;--muted:#5b6472;--link:#0a58ca}}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.topbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:10px 20px;background:#111;border-bottom:3px solid var(--red)}
+.brand{font-weight:900;font-size:22px;color:#fff;background:var(--red);padding:2px 10px;letter-spacing:1px}
+.brand span{font-weight:400;font-size:14px;margin-left:4px;text-transform:lowercase}
+.search{display:flex;flex:1;min-width:220px;max-width:520px}
+.search input{flex:1;padding:8px 12px;border:1px solid #333;border-radius:6px 0 0 6px;background:#1d2027;color:#fff;font-size:15px}
+.search button{padding:8px 14px;border:0;border-radius:0 6px 6px 0;background:var(--red);color:#fff;font-weight:600;cursor:pointer}
+.nav{display:flex;gap:14px;flex-wrap:wrap}.nav a{color:#ddd;font-weight:500}
+main{max-width:1100px;margin:0 auto;padding:24px 20px;min-height:70vh}
+.footer{border-top:1px solid var(--line);color:var(--muted);font-size:13px;padding:16px 20px;text-align:center}
+.loading,.error{padding:40px;text-align:center;color:var(--muted)}.error{color:var(--red)}
+h1{margin:0 0 8px;font-size:30px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin:20px 0}
+.stat{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:8px;padding:14px}
+.stat b{display:block;font-size:26px}.stat span{color:var(--muted);font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px;color:var(--text)}
+.card:hover{border-color:var(--red);text-decoration:none}
+.results{list-style:none;padding:0}.results li{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin-bottom:10px}
+.results .meta{color:var(--muted);font-size:13px}.results mark{background:#e6242933;color:inherit;padding:0 2px}
+.cols{columns:3 240px;padding-left:18px}
+.btn{display:inline-block;margin-top:12px;padding:8px 16px;border-radius:6px;border:1px solid var(--line);background:var(--panel);color:var(--text);cursor:pointer}
+.btn:hover{border-color:var(--red)}
+.article-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;border-bottom:1px solid var(--line);margin-bottom:16px}
+.article-head .src{font-size:13px;white-space:nowrap}
+.tags{margin-top:28px;font-size:13px}.tags a{display:inline-block;margin:3px;padding:2px 8px;border:1px solid var(--line);border-radius:12px}
+/* Nội dung render từ Fandom */
+.wiki img{max-width:100%;height:auto}
+.wiki table{border-collapse:collapse;max-width:100%;display:block;overflow-x:auto}
+.wiki td,.wiki th{border:1px solid var(--line);padding:4px 8px}
+.wiki .portable-infobox{float:right;width:300px;max-width:100%;margin:0 0 16px 20px;background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.wiki .pi-title{background:var(--red);color:#fff;margin:0;padding:8px 12px;font-size:18px}
+.wiki .pi-header{background:var(--line);margin:0;padding:6px 12px;font-size:14px}
+.wiki .pi-item{padding:6px 12px;border-bottom:1px solid var(--line)}
+.wiki .pi-data-label{font-weight:700;font-size:13px;margin:0}
+.wiki .pi-image img{width:100%}
+.wiki .toc{background:var(--panel);border:1px solid var(--line);padding:8px 16px;display:inline-block;border-radius:8px}
+.wiki .mw-editsection,.wiki .navbox,.wiki .reference-text sup{display:none}
+@media (max-width:700px){.wiki .portable-infobox{float:none;width:100%;margin:0 0 16px}}
